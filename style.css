@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif, Arial;
+}
+
+body { background-color: #ffffff; color: #000; }
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 15%;
+    align-items: center;
+}
+
+.logo { font-weight: bold; font-size: 22px; display: flex; align-items: center; }
+
+.to-box { background: #E8E8E8; padding: 2px 8px; border-radius: 4px; color: #555; }
+
+.do-box { background: #0022FF; padding: 2px 8px; border-radius: 4px; color: #fff; margin-left: 3px; }
+
+.nav-links span {
+    margin-left: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #888;
+}
+
+.nav-links .active { color: #0022FF; font-weight: bold; }
+
+
+.container { max-width: 550px; margin: 20px auto; padding: 20px; }
+
+.header-section h1 { font-size: 32px; font-weight: 800; margin-bottom: 8px; }
+
+.header-section p { color: #999; font-size: 14px; margin-bottom: 35px; }
+
+
+.input-container { display: flex; gap: 10px; margin-bottom: 30px; }
+
+input {
+    flex: 1;
+    padding: 14px 18px;
+    border: 1px solid #F0F0F0;
+    border-radius: 8px;
+    background: #FAFAFA;
+    outline: none;
+}
+
+#add-btn {
+    background: #0022FF;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.todo-item {
+    background: #F6F6F6;
+    padding: 18px 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.delete-icon {
+    border: 1px solid #FF5C5C;
+    color: #FF5C5C;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    background: white;
+}
+
+.stats { margin-top: 25px; font-weight: bold; font-size: 15px; }
+
+
+#about-page { text-align: center; }
+
+.illustration img { width: 100%; max-width:700px; margin: 40px 0; }
+
+.footer-text { margin-top: 50px; color: #999; font-size: 13px; }
+
+.footer-text span { color: #0022FF; font-weight: bold; }
+
+.hidden { display: none; }
+
+
+#mobile-add-btn { display: none; }
+
+@media (max-width: 600px) {
+    nav { padding: 20px 5%; }
+    #add-btn { display: none; }
+    #mobile-add-btn {
+        display: block;
+        width: 90%;
+        position: fixed;
+        bottom: 20px;
+        left: 5%;
+        background: #0022FF;
+        color: white;
+        padding: 15px;
+        border: none;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 16px;
+    }
+}
+
+
